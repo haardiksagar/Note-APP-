@@ -1,4 +1,3 @@
-import fastapi
 from fastapi import APIRouter
 from models.note import Note
 from fastapi import FastAPI, Request
